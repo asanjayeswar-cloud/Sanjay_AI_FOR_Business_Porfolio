@@ -28,4 +28,14 @@ These projects helped me understand how to approach practical problems such as p
 ## AI Statement
 
 I used Generative AI as a coding and learning assistant throughout these projects. It helped generate and revise portions of code, troubleshoot errors and package dependencies, explain machine learning concepts, and organize written explanations. Examples included generating code for classifying the digit “3,” creating evaluation plots and decision-boundary visualizations, explaining feature scaling and dimensionality reduction, troubleshooting TensorBoard, and helping design the preprocessing function and neural network for SMS spam detection. I also used AI to help draft and format this README reflection. AI contributed to both the implementation and presentation of my work alongside the course materials and textbook examples. I recognize that AI-generated code and explanations can contain mistakes, and I remain responsible for checking their accuracy, understanding the methods used, and following the course requirements.
+Projects completed in this course:<br>
+Project 1 Chapter 1: Machine Learning Review<br>
+Project 2 Chapter 3: Classification<br>
+Project 3 Chapter 5: Support Vector Machines<br>
+Project 4 Chapter 6: Decision Trees<br>
+Project 5 Chapter 8: Dimensionality Reduction<br>
+Project 6 Chapter 10: Artificial Neural Networks<br>
+Project 7 Chapter 16: Natural Language Processing<br>
+Link to the Project Notebooks:<br>
+https://drive.google.com/drive/folders/1xOqQG1l8FHyQTsFPoMpId6NK3T5xYgDk?usp=sharing
 
